@@ -1,10 +1,4 @@
-FROM maven:3.8.4-openjdk-17-slim AS build
-WORKDIR /app
-COPY . .
-RUN mvn clean package -DskipTests
-
-FROM openjdk:17-slim
-WORKDIR /app
-COPY --from=build /app/target/*.jar app.jar
+FROM openjdk:17
 EXPOSE 8065
-ENTRYPOINT ["java", "-jar", "app.jar"]
+ADD target/gateway-0.0.1-SNAPSHOT.jar gateway-0.0.1-SNAPSHOT.jar
+ENTRYPOINT ["java","-jar","/gateway-0.0.1-SNAPSHOT.jar"]
