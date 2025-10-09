@@ -63,7 +63,7 @@ services:
     build: ./microservices/User
     container_name: user-service
     ports:
-      - "8081:8081"
+      - "8087:8087"
     depends_on:
       - eureka
       - config-server
@@ -75,9 +75,9 @@ services:
       - SPRING_DATASOURCE_URL=jdbc:postgresql://postgres:5432/st2i_db
       - SPRING_DATASOURCE_USERNAME=postgres
       - SPRING_DATASOURCE_PASSWORD=iheb
-      - SERVER_PORT=8081
+      - SERVER_PORT=8087
       # If needed to force the port when not set in properties:
-      # - SERVER_PORT=8081
+      # - SERVER_PORT=8087
     networks:
       - microservices-network
     restart: unless-stopped
@@ -100,7 +100,7 @@ services:
       - SPRING_DATASOURCE_USERNAME=postgres
       - SPRING_DATASOURCE_PASSWORD=iheb
       # Override the hardcoded localhost URL in properties to use service DNS:
-      - USER_SERVICE_URL=http://user-service:8081
+      - USER_SERVICE_URL=http://user-service:8087
       - SERVER_PORT=8082
     networks:
       - microservices-network

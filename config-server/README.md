@@ -22,7 +22,7 @@ Le Config Server centralise toutes les configurations des microservices de l'arc
 
 ### 3. User Service
 - **Fichier**: `config/user-service.properties`
-- **Port**: 8081
+- **Port**: 8087
 - **Fonction**: Gestion des utilisateurs, authentification, autorisation
 
 ## Utilisation

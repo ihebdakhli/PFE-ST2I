@@ -37,7 +37,7 @@ echo URLs d'acces :
 echo - Eureka Server: http://localhost:8761
 echo - Config Server: http://localhost:8888
 echo - Gateway: http://localhost:8065
-echo - User Service: http://localhost:8081
+echo - User Service: http://localhost:8087
 echo.
 echo Appuyez sur une touche pour fermer cette fenetre...
 pause >nul 
