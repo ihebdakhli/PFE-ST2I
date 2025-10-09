@@ -1,0 +1,3 @@
+CREATE DATABASE st2i_db;
+CREATE DATABASE programmes;
+
